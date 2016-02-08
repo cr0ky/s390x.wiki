@@ -16,9 +16,15 @@ Then unpack, configure, make and install the package.
 `$ ./configure    `   
 `$ make    `   
 `$ make install`   
-    
+  
+After this run:  `$ ruby --version`  this should output something like this:  
+`ruby 2.2.2p95 (2015-04-13 revision 50295) [s390x-linux]` 
+  
+### 2) Puppet (version 4.3.2) 
+Get the versions source code: [https://github.com/puppetlabs/puppet/releases/tag/4.3.2](https://github.com/puppetlabs/puppet/releases/tag/4.3.2 )  
 
-### 2) Puppet 
+`$ tar -xvf puppet-4.3.2.tar.gz` 
+`$ cd puppet-4.3.2` 
 
 
 
