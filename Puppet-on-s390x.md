@@ -7,7 +7,7 @@ And how to set up puppet (for example master-client situation.)***
 This how to will cover the installation of RUBY, Puppet, Hiera and Facter. It won't cover on how to set up puppet in a server-client env. This how to is tested on RHEL6 and RHEL7. 
 
 ### 1) Ruby  (version 2.2.2) 
-
+[https://github.com/cr0ky/s390x/wiki/Ruby-on-s390x](https://github.com/cr0ky/s390x/wiki/Ruby-on-s390x)
   
 ### 2) Puppet (version 4.3.2) 
 Get the versions source code: [https://github.com/puppetlabs/puppet/releases/tag/4.3.2](https://github.com/puppetlabs/puppet/releases/tag/4.3.2 )  
