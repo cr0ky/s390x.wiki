@@ -10,9 +10,10 @@ This how to will cover the installation of RUBY, Puppet, Hiera and Facter. It wo
 [https://github.com/cr0ky/s390x/wiki/Ruby-on-s390x](https://github.com/cr0ky/s390x/wiki/Ruby-on-s390x)  
 (Separate page since Ruby is used for more things) 
 
-### 2) Installing facter (version 3.1.0) 
+### 2) Installing facter (version 3.1.4) 
 Puppet requires facter to be installed. (Collects facts from the clients more info: [https://puppetlabs.com/facter](https://puppetlabs.com/facter))  
 Get the latest facter version here: [https://github.com/puppetlabs/facter/releases](https://github.com/puppetlabs/facter/releases) Or here: [https://downloads.puppetlabs.com/facter/](https://downloads.puppetlabs.com/facter/)
+In order to make (cmake) facter, you will need cmake version 3.2.2 or higher. (if not check: [https://github.com/cr0ky/s390x/wiki/cmake-on-s390x](https://github.com/cr0ky/s390x/wiki/cmake-on-s390x) )  
 
 
   
