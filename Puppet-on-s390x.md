@@ -10,11 +10,12 @@ This how to will cover the installation of RUBY, Puppet, Hiera and Facter. It wo
 [https://github.com/cr0ky/s390x/wiki/Ruby-on-s390x](https://github.com/cr0ky/s390x/wiki/Ruby-on-s390x)  
 (Separate page since Ruby is used for more things) 
 
-### 2) Installing facter
-Puppet requires facter to be installed. (Collects facts from the clients more info: [https://puppetlabs.com/facter](https://puppetlabs.com/facter))
+### 2) Installing facter (version 3.1.4) 
+Puppet requires facter to be installed. (Collects facts from the clients more info: [https://puppetlabs.com/facter](https://puppetlabs.com/facter))  
+Get the latest facter version here: [https://github.com/puppetlabs/facter/releases](https://github.com/puppetlabs/facter/releases)
   
 ### 3) Puppet (version 4.3.2) 
-Get the versions source code: [https://github.com/puppetlabs/puppet/releases/tag/4.3.2](https://github.com/puppetlabs/puppet/releases/tag/4.3.2 )  
+Get the versions source code: [https://github.com/puppetlabs/puppet/releases/tag/4.3.2]  Or here: [https://downloads.puppetlabs.com/facter/](https://downloads.puppetlabs.com/facter/)(https://github.com/puppetlabs/puppet/releases/tag/4.3.2 )  
 
 `$ tar -xvf puppet-4.3.2.tar.gz` 
 `$ cd puppet-4.3.2` 
