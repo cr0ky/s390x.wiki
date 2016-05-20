@@ -20,9 +20,9 @@ make install`
 <br />
 Install mhash: <br />
 `./configure
-
+ 
 make
-
+ 
 make install`
 <br />
 Then in the unzipped php directory go to:  ./ext/mcrypt/ <br />
