@@ -12,11 +12,9 @@ Then download mhash (you need it as a dependency):  https://sourceforge.net/proj
 You will need g++ to build this, just check with yum or:  `yum install gcc-c++`
 <br />
 Install libmcrypt: <br />
-`./configure --disable-posix-threads --enable-static
-
-make
-
-make install`
+`./configure --disable-posix-threads --enable-static`
+`make`
+`make install`
 <br />
 Install mhash: <br />
 `./configure
