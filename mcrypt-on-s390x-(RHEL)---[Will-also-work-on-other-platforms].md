@@ -17,24 +17,17 @@ Install libmcrypt: <br />
 `make install` <br />
 <br />
 Install mhash: <br />
-`./configure
- 
-make
- 
-make install`
+`./configure`<br />
+`make`<br />
+`make install`<br />
 <br />
 Then in the unzipped php directory go to:  ./ext/mcrypt/ <br />
 The the following code:<br />
-`phpize
-
-aclocal
-
-./configure
-
-make
-
-make install
-
-service httpd restart`
+`phpize`<br />
+`aclocal`<br />
+`./configure`<br />
+`make`<br />
+`make install`<br />
+`service httpd restart`<br />
 <br />
 Then verify with: `php --ini` to check if  mcrypt is available. 
