@@ -12,22 +12,22 @@ Then download mhash (you need it as a dependency):  https://sourceforge.net/proj
 You will need g++ to build this, just check with yum or:  `yum install gcc-c++`
 <br />
 Install libmcrypt: <br />
-`./configure --disable-posix-threads --enable-static
-make
+`./configure --disable-posix-threads --enable-static<br />
+make<br />
 make install`
 <br />
 Install mhash: <br />
-`./configure
-make
+`./configure<br />
+make<br />
 make install`
 <br />
 Then in the unzipped php directory go to:  ./ext/mcrypt/ <br />
 The the following code:<br />
-`phpize
-aclocal
-./configure
-make
-make install
+`phpize<br />
+aclocal<br />
+./configure<br />
+make<br />
+make install<br />
 service httpd restart`
 <br />
 Then verify with: `php --ini` to check if  mcrypt is available. 
